@@ -26,3 +26,12 @@ This repository contains homework assignments and projects for **ISYE 6740: Comp
     - `FinalReport_HW4.pdf`: Detailed analysis and report.
     - `classifier_framework.py`: Python classifier comparison framework.
     - `requirements.txt`: Python package dependencies.
+
+- **[HW5: Support Vector Machines, Regularization & CUSUM](./HW5_SVM_Lasso_Ridge_CUSUM)**
+  - **Topics**: Support Vector Machines (SVM), Random Forests, AdaBoost, Lasso & Ridge Regularization, CUSUM Change-Point Detection.
+  - **Contents**:
+    - `FinalReport_HW5.pdf`: Detailed analysis and report.
+    - `classifer_comparison.py`: Classification framework comparing SVM, Random Forests, and AdaBoost.
+    - `lasso_ridge.py`: Lasso and Ridge regression regularization analysis.
+    - `cusum_detection.py` / `cusum.py`: Cumulative Sum (CUSUM) change-point detection algorithm.
+    - `requirements.txt`: Python package dependencies.
