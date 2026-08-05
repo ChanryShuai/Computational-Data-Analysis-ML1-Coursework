@@ -4,6 +4,15 @@ This repository contains homework assignments and projects for **ISYE 6740: Comp
 
 ## Coursework Index
 
+- **[HW1: K-Means, Image Compression & Spectral Clustering](./HW1_KMeans_ImageClustering_SpectralClustering)**
+  - **Topics**: $K$-Means Clustering, Image Color Quantization & Compression, Spectral Clustering, Political Blogs Graph Analysis, LLM Weight Vector Compression.
+  - **Contents**:
+    - `FinalReport_HW1.pdf`: Detailed analysis and report.
+    - `KMeans.py`: $K$-Means implementation for image compression and quantization.
+    - `political_blogs_clustering.py`: Spectral clustering on network adjacency graphs.
+    - `embedding_compression.py`: $K$-Means embedding vector compression for LLMs.
+    - `requirements.txt`: Python package dependencies.
+
 - **[HW2: PCA, Eigenfaces & ISOMAP](./HW2_PCA_Eigenfaces_ISOMAP)**
   - **Topics**: Principal Component Analysis (PCA), Eigenfaces for Facial Recognition, ISOMAP Manifold Learning, Adjacency Matrix Graph Construction.
   - **Contents**:
