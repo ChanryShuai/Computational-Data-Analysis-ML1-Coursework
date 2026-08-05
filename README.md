@@ -11,3 +11,11 @@ This repository contains homework assignments and projects for **ISYE 6740: Comp
     - `eigen_faces.py`: Python implementation for PCA and Eigenface projection.
     - `order_of_faces.py`: Python implementation for ISOMAP facial ordering.
     - `requirements.txt`: Python package dependencies.
+
+- **[HW3: Density Estimation, GMM & EM Algorithm](./HW3_Density_Estimation_GMM_EM)**
+  - **Topics**: Histogram Density Estimation, Kernel Density Estimation (KDE), Gaussian Mixture Models (GMM), Expectation-Maximization (EM) Algorithm, K-Means Clustering.
+  - **Contents**:
+    - `FinalReport_HW3.pdf`: Detailed analysis and report.
+    - `density_estimation.py`: Python implementation for 1D/2D histogram and KDE density estimation.
+    - `estimation_optimization.py`: Python implementation for GMM, EM algorithm, and K-Means.
+    - `requirements.txt`: Python package dependencies.
