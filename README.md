@@ -19,3 +19,10 @@ This repository contains homework assignments and projects for **ISYE 6740: Comp
     - `density_estimation.py`: Python implementation for 1D/2D histogram and KDE density estimation.
     - `estimation_optimization.py`: Python implementation for GMM, EM algorithm, and K-Means.
     - `requirements.txt`: Python package dependencies.
+
+- **[HW4: Classification Frameworks (Naive Bayes, KNN, Logistic Regression)](./HW4_Classification_NaiveBayes_KNN_LogReg)**
+  - **Topics**: Naive Bayes Classifier, $k$-Nearest Neighbors (KNN), Logistic Regression, PCA Dimensionality Reduction for Classification, Decision Boundary Visualization.
+  - **Contents**:
+    - `FinalReport_HW4.pdf`: Detailed analysis and report.
+    - `classifier_framework.py`: Python classifier comparison framework.
+    - `requirements.txt`: Python package dependencies.
