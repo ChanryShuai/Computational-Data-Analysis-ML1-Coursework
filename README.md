@@ -35,3 +35,11 @@ This repository contains homework assignments and projects for **ISYE 6740: Comp
     - `lasso_ridge.py`: Lasso and Ridge regression regularization analysis.
     - `cusum_detection.py` / `cusum.py`: Cumulative Sum (CUSUM) change-point detection algorithm.
     - `requirements.txt`: Python package dependencies.
+
+- **[HW6: LWLR, Bias-Variance Tradeoff, Random Forest & One-Class SVM](./HW6_LWLR_BiasVariance_RandomForest_1ClassSVM)**
+  - **Topics**: Locally Weighted Linear Regression (LWLR), Bias-Variance Tradeoff Analysis, Random Forest Classifier, One-Class SVM Anomaly Detection.
+  - **Contents**:
+    - `FinalReport_HW6.pdf`: Detailed analysis and report.
+    - `LWLR_BiasVariance_Tradeoff.py`: Locally Weighted Linear Regression & Bias-Variance Tradeoff script.
+    - `RandomForest_1ClassSVM.py`: Random Forest & One-Class SVM evaluation script.
+    - `requirements.txt`: Python package dependencies.
