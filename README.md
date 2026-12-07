@@ -1,4 +1,4 @@
-# Computational Data Analysis (ISYE 6740 / ML1) Coursework
+# Computational Data Analysis
 
 This repository contains assignments and projects for **Computational Data Analysis / Machine Learning I**.
 
